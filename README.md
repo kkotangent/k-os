@@ -45,4 +45,4 @@ overlaid with the orph shrine footprint:
 
 3d render:
 
-![3d render](3d.png)
+![3d render](images/3d.png)
