@@ -10,7 +10,7 @@
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
-| Week 3 | Tier 2 | 6h | 1 |
+| Week 3 | Tier 1 | 6h | 1 |
 
 ## Contents
 
